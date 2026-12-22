@@ -6,21 +6,6 @@
 
 <mark>长期招收硕士/博士研究生，欢迎感兴趣的同学报考申请！</mark>
 
-## 🔗 课题组与平台
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://town.sufeailabtown.dpdns.org/"><strong>🏘️ 课题组小镇</strong></a><br>
-      <a href="https://town.sufeailabtown.dpdns.org/"><img src="assets/lab-town.png" alt="课题组小镇" style="width:100%;height:auto;"></a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://shoutan.molifund.com/stock_crypto/"><strong>📈 量化平台</strong></a><br>
-      <a href="https://shoutan.molifund.com/stock_crypto/"><img src="assets/quant-platform.png" alt="量化平台" style="width:100%;height:auto;"></a>
-    </td>
-  </tr>
-</table>
-
 ---
 
 ## 📚 代表性论文
@@ -69,3 +54,20 @@ Xu Yao, Wenyilin Xiao, Hailiang Huang, Songqiao Han, <u>Minqi Jiang</u>. "LENS-A
 - **邮箱：** [jiangminqi@mail.shufe.edu.cn](mailto:jiangminqi@mail.shufe.edu.cn)
 - **知乎：** [芝士确实是热量](https://www.zhihu.com/people/jiang-min-qi-56)
 - **GitHub：** [Minqi824](https://github.com/Minqi824)
+
+---
+
+## 🔗 课题组与平台
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://town.sufeailabtown.dpdns.org/"><strong>🏘️ 课题组小镇</strong></a><br>
+      <a href="https://town.sufeailabtown.dpdns.org/"><img src="assets/lab-town.png" alt="课题组小镇" style="width:100%;height:auto;"></a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://shoutan.molifund.com/stock_crypto/"><strong>📈 量化平台</strong></a><br>
+      <a href="https://shoutan.molifund.com/stock_crypto/"><img src="assets/quant-platform.png" alt="量化平台" style="width:100%;height:auto;"></a>
+    </td>
+  </tr>
+</table>

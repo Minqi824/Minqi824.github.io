@@ -6,21 +6,6 @@ I am an Assistant Professor at [Shanghai University of Finance and Economics (SU
 
 <mark>I am recruiting Master's and Ph.D. students on a long-term basis. Interested students are welcome to apply!</mark>
 
-## 🔗 Research Platforms
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://town.sufeailabtown.dpdns.org/"><strong>🏘️ SUFE AI Lab Town</strong></a><br>
-      <a href="https://town.sufeailabtown.dpdns.org/"><img src="assets/lab-town.png" alt="SUFE AI Lab Town" style="width:100%;height:auto;"></a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://shoutan.molifund.com/stock_crypto/"><strong>📈 Quantitative Finance Platform</strong></a><br>
-      <a href="https://shoutan.molifund.com/stock_crypto/"><img src="assets/quant-platform.png" alt="Quantitative Finance Platform" style="width:100%;height:auto;"></a>
-    </td>
-  </tr>
-</table>
-
 ---
 
 ## 📚 Selected Publications
@@ -69,3 +54,20 @@ Xu Yao, Wenyilin Xiao, Hailiang Huang, Songqiao Han, <u>Minqi Jiang</u>. "LENS-A
 - **Email:** [jiangminqi@mail.shufe.edu.cn](mailto:jiangminqi@mail.shufe.edu.cn)
 - **知乎:** [芝士确实是热量](https://www.zhihu.com/people/jiang-min-qi-56)
 - **GitHub:** [Minqi824](https://github.com/Minqi824)
+
+---
+
+## 🔗 Research Platforms
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://town.sufeailabtown.dpdns.org/"><strong>🏘️ SUFE AI Lab Town</strong></a><br>
+      <a href="https://town.sufeailabtown.dpdns.org/"><img src="assets/lab-town.png" alt="SUFE AI Lab Town" style="width:100%;height:auto;"></a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://shoutan.molifund.com/stock_crypto/"><strong>📈 Quantitative Finance Platform</strong></a><br>
+      <a href="https://shoutan.molifund.com/stock_crypto/"><img src="assets/quant-platform.png" alt="Quantitative Finance Platform" style="width:100%;height:auto;"></a>
+    </td>
+  </tr>
+</table>
