@@ -29,21 +29,21 @@ See my [Google Scholar](https://scholar.google.com/citations?user=OBdS69UAAAAJ&h
 
 ### Peer-reviewed Papers
 
-Xu Yao, Wenyilin Xiao, Hailiang Huang, Songqiao Han, Minqi Jiang. "LENS-AD: Organizing LLM Knowledge for Few-Shot Tabular Anomaly Detection." *International Conference on Learning Representations (ICLR), 2027.*
+Xu Yao, Wenyilin Xiao, Hailiang Huang, Songqiao Han, <u>Minqi Jiang</u>. "LENS-AD: Organizing LLM Knowledge for Few-Shot Tabular Anomaly Detection." <strong style="color:#00008B;"><em>International Conference on Learning Representations (ICLR), 2027. Acceptance Rate: 25.4%.</em></strong>
 
-[[📄 **PDF**]](https://arxiv.org/pdf/2612.05039) [[💻 **Code**]](https://github.com/ChongERxhc/SobolevLoss) Haochen Xu, Linduo Huang, Songqiao Han†, Minqi Jiang†. "Reconstruction-Based Sobolev Supervision for Time Series Forecasting." *AAAI Conference on Artificial Intelligence (AAAI), 2027.*
+[[📄 **PDF**]](https://arxiv.org/pdf/2612.05039) [[💻 **Code**]](https://github.com/ChongERxhc/SobolevLoss) Haochen Xu, Linduo Huang, Songqiao Han†, <u>Minqi Jiang</u>†. "Reconstruction-Based Sobolev Supervision for Time Series Forecasting." <strong style="color:#00008B;"><em>AAAI Conference on Artificial Intelligence (AAAI), 2027. Acceptance Rate: 13.2%.</em></strong>
 
-[[📄 **Paper**]](https://doi.org/10.1145/3770855.3817551) [[💻 **Code**]](https://github.com/SUFE-AILAB/TSCOMP) Shuang Liang\*, Chaochuan Hou\*, Xu Yao\*, Shiping Wang\*, Hailiang Huang†, Songqiao Han†, Minqi Jiang†. "Beyond Holistic Models: Systematic Component-level Benchmarking of Deep Multivariate Time-Series Forecasting." *ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 2026. Databases and Information Retrieval, First Tier.*<br>
+[[📄 **Paper**]](https://doi.org/10.1145/3770855.3817551) [[💻 **Code**]](https://github.com/SUFE-AILAB/TSCOMP) Shuang Liang\*, Chaochuan Hou\*, Xu Yao\*, Shiping Wang\*, Hailiang Huang†, Songqiao Han†, <u>Minqi Jiang</u>†. "Beyond Holistic Models: Systematic Component-level Benchmarking of Deep Multivariate Time-Series Forecasting." <strong style="color:#00008B;"><em>ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 2026. Databases and Information Retrieval, First Tier. Acceptance Rate: ~29% (Datasets and Benchmarks Track).</em></strong><br>
 **Keywords:** Time-series forecasting, component-level benchmarking, automated model selection.
 
-[[📄 **Paper**]](https://doi.org/10.1145/3770855.3817536) [[💻 **Code**]](https://github.com/SUFE-AILAB/WSADBench) Xu Yao\*, Siyuan Zhou\*, Zhenbo Wu\*, Chaochuan Hou\*, Shuang Liang\*, Shiping Wang\*, Hailiang Huang†, Songqiao Han†, Minqi Jiang†. "Rethinking Weak Supervision in Anomaly Detection: A Comprehensive Benchmark." *ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 2026. Databases and Information Retrieval, First Tier.*<br>
+[[📄 **Paper**]](https://doi.org/10.1145/3770855.3817536) [[💻 **Code**]](https://github.com/SUFE-AILAB/WSADBench) Xu Yao\*, Siyuan Zhou\*, Zhenbo Wu\*, Chaochuan Hou\*, Shuang Liang\*, Shiping Wang\*, Hailiang Huang†, Songqiao Han†, <u>Minqi Jiang</u>†. "Rethinking Weak Supervision in Anomaly Detection: A Comprehensive Benchmark." <strong style="color:#00008B;"><em>ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 2026. Databases and Information Retrieval, First Tier. Acceptance Rate: ~29% (Datasets and Benchmarks Track).</em></strong><br>
 **Keywords:** Weakly supervised learning, large-scale benchmarking, tabular foundation models.
 
-[[📄 **PDF**]](https://arxiv.org/abs/2301.07597) [[💻 **Code**]](https://github.com/Hello-SimpleAI/chatgpt-comparison-detection) Biyang Guo\*, Xin Zhang\*, Ziyuan Wang\*, Minqi Jiang\*, Jinran Nie\*, Yuxuan Ding, Jianwei Yue, Yupeng Wu. "How Close is ChatGPT to Human Experts? Comparison Corpus, Evaluation, and Detection." *International Joint Conference on Artificial Intelligence (IJCAI), LLM Workshop, 2023.*
+[[📄 **PDF**]](https://arxiv.org/abs/2301.07597) [[💻 **Code**]](https://github.com/Hello-SimpleAI/chatgpt-comparison-detection) Biyang Guo\*, Xin Zhang\*, Ziyuan Wang\*, <u>Minqi Jiang</u>\*, Jinran Nie\*, Yuxuan Ding, Jianwei Yue, Yupeng Wu. "How Close is ChatGPT to Human Experts? Comparison Corpus, Evaluation, and Detection." <strong style="color:#00008B;"><em>International Joint Conference on Artificial Intelligence (IJCAI), LLM Workshop, 2023. Workshop acceptance rate not publicly reported.</em></strong>
 
-[[📄 **Paper**]](https://dl.acm.org/doi/10.1145/3580305.3599258) [[💻 **Code**]](https://github.com/Minqi824/Overlap) Minqi Jiang, Songqiao Han, Hailiang Huang. "Anomaly Detection with Score Distribution Discrimination." *ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 2023.*
+[[📄 **Paper**]](https://dl.acm.org/doi/10.1145/3580305.3599258) [[💻 **Code**]](https://github.com/Minqi824/Overlap) <u>Minqi Jiang</u>, Songqiao Han, Hailiang Huang. "Anomaly Detection with Score Distribution Discrimination." <strong style="color:#00008B;"><em>ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 2023. Acceptance Rate: 22.1%.</em></strong>
 
-[[📄 **PDF**]](https://arxiv.org/abs/2206.09426) [[💻 **Code**]](https://github.com/Minqi824/ADBench) Songqiao Han\*, Xiyang Hu\*, Hailiang Huang\*, Minqi Jiang\*, Yue Zhao\*. "ADBench: Anomaly Detection Benchmark." *Advances in Neural Information Processing Systems (NeurIPS), 2022.*
+[[📄 **PDF**]](https://arxiv.org/abs/2206.09426) [[💻 **Code**]](https://github.com/Minqi824/ADBench) Songqiao Han\*, Xiyang Hu\*, Hailiang Huang\*, <u>Minqi Jiang</u>\*, Yue Zhao\*. "ADBench: Anomaly Detection Benchmark." <strong style="color:#00008B;"><em>Advances in Neural Information Processing Systems (NeurIPS), 2022. Acceptance Rate: 36.5% (Datasets and Benchmarks Track).</em></strong>
 
 [[📄 **PDF**]](https://www.sciencedirect.com/science/article/abs/pii/S1062976920301757) Jiang Minqi, Jiapeng Liu, Lu Zhang. "An Extended Regularized Kalman Filter Based on Genetic Algorithm: Application to Dynamic Asset Pricing Models." *The Quarterly Review of Economics and Finance 79 (2021): 28–44.*
 
@@ -55,7 +55,7 @@ Xu Yao, Wenyilin Xiao, Hailiang Huang, Songqiao Han, Minqi Jiang. "LENS-AD: Orga
 
 ### Preprints & Under Submission
 
-[[📄 **PDF**]](https://arxiv.org/abs/2302.04549) Minqi Jiang\*, Chaochuan Hou\*, Ao Zheng\*, Xiyang Hu\*, Songqiao Han, Hailiang Huang, Xiangnan He, Philip S. Yu, Yue Zhao. "Weakly Supervised Anomaly Detection: A Survey."
+[[📄 **PDF**]](https://arxiv.org/abs/2302.04549) <u>Minqi Jiang</u>\*, Chaochuan Hou\*, Ao Zheng\*, Xiyang Hu\*, Songqiao Han, Hailiang Huang, Xiangnan He, Philip S. Yu, Yue Zhao. "Weakly Supervised Anomaly Detection: A Survey."
 
 ## 💡 Research Interests
 
