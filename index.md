@@ -59,12 +59,10 @@ Xu Yao, Wenyilin Xiao, Hailiang Huang, Songqiao Han, <u>Minqi Jiang</u>. "LENS-A
 
 ## 💡 Research Interests
 
-- **Semi- / Weakly-Supervised Anomaly Detection**
-- **Out-of-Distribution (OOD) Detection**
-- **Anomaly Detection Benchmarks**
+- **Semi- / Weakly-Supervised Anomaly Detection / Out-of-Distribution (OOD) Detection**
+- **Anomaly Detection Benchmarks / Foundation Models**
 - **Automated Machine Learning**
-- **Time-Series Forecasting**
-- **Quantitative Finance**
+- **Time-Series Forecasting / Quantitative Finance**
 
 ## 📫 Contact
 
